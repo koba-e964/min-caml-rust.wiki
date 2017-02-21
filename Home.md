@@ -6,11 +6,11 @@ This project is a port of [min-caml](https://github.com/esumii/min-caml) from OC
 ### Target-independent
 | File | Status |
 | --- | --- |
-| syntax.ml | done |
-| type.ml | done |
+| syntax.ml | :white_check_mark: |
+| type.ml | :white_check_mark: |
 | id.ml | partial |
-| lexer.mll | partial |
-| parser.mly | partial |
+| lexer.mll | partial (replaced with `nom`) |
+| parser.mly | partial (replaced with `nom`) |
 | typing.ml |
 |alpha.ml | 
 |anchor.ml
