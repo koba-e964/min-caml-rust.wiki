@@ -1,6 +1,8 @@
 # MinCaml on Rust
 This project is a port of [min-caml](https://github.com/esumii/min-caml) from OCaml to Rust.
 
+Currently, nothing works.
+
 ## Progress
 
 ### Target-independent
@@ -21,6 +23,7 @@ This project is a port of [min-caml](https://github.com/esumii/min-caml) from OC
 |elim.ml
 |inline.ml
 |kNormal.ml
+|main.ml
 
 ### Target-specific
 | File | Status |
