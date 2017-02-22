@@ -13,7 +13,7 @@ Currently, nothing works.
 | id.ml | partial |
 | lexer.mll | partial (replaced with `nom`) |
 | parser.mly | partial (replaced with `nom`) |
-| typing.ml | almost done (`let rec` is not supported) (full of ugly hacks) |
+| typing.ml | :white_check_mark: (full of ugly hacks) |
 |alpha.ml | 
 |anchor.ml
 |assoc.ml
