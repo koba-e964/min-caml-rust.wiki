@@ -13,7 +13,7 @@ Currently, nothing works.
 | id.ml | partial |
 | lexer.mll | partial (replaced with `nom`) |
 | parser.mly | partial (replaced with `nom`) |
-| typing.ml | partial (`deref_typ`, `deref_term` and `occur` are almost done, `g` and `unify` are not yet finished) |
+| typing.ml | almost done (`let rec` is not supported) (full of ugly hacks) |
 |alpha.ml | 
 |anchor.ml
 |assoc.ml
