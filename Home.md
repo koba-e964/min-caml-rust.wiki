@@ -14,6 +14,7 @@ Currently, nothing works.
 | lexer.mll | partial (replaced with `nom`) |
 | parser.mly | partial (replaced with `nom`) |
 | typing.ml | :white_check_mark: (full of ugly hacks) |
+| kNormal.ml | `fv` is done |
 |alpha.ml | 
 |anchor.ml
 |assoc.ml
@@ -22,7 +23,6 @@ Currently, nothing works.
 |constFold.ml
 |elim.ml
 |inline.ml
-|kNormal.ml
 |main.ml
 
 ### Target-specific
