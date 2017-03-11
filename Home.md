@@ -14,7 +14,7 @@ Currently, nothing works.
 | lexer.mll | partial (replaced with `nom`) |
 | parser.mly | partial (replaced with `nom`) |
 | typing.ml | :white_check_mark: (full of ugly hacks) |
-| kNormal.ml | `fv` is done, `g` is halfway done (1 case remaining, approx. 0.6 hour work) |
+| kNormal.ml | `fv` is done, `g` is almost done (extfunapp case is remaining, approx. 0.6 hour work) |
 |alpha.ml | 
 |anchor.ml
 |assoc.ml
