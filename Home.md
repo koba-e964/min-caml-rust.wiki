@@ -10,11 +10,11 @@ Currently, nothing works.
 | --- | --- |
 | syntax.ml | :white_check_mark: |
 | type.ml | :white_check_mark: |
-| id.ml | partial |
+| id.ml | :white_check_mark: |
 | lexer.mll | partial (replaced with `nom`) |
 | parser.mly | partial (replaced with `nom`) |
 | typing.ml | :white_check_mark: (full of ugly hacks) |
-| kNormal.ml | ✅  |
+| kNormal.ml | :white_check_mark: |
 |alpha.ml | 
 |anchor.ml
 |assoc.ml
