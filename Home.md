@@ -34,5 +34,5 @@ Currently, nothing works.
 | simm.ml
 | virtual.ml
 
-### Known problems
+## Known problems
 lexer/parser fails to parse identifiers that contain `_` (underscores).
