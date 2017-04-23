@@ -14,7 +14,7 @@ Currently, nothing works.
 | lexer.mll | partial (replaced with `nom`) |
 | parser.mly | partial (replaced with `nom`) |
 | typing.ml | :white_check_mark: (full of ugly hacks) |
-| kNormal.ml | `fv` is done, `g` is almost done (extfunapp case is remaining, approx. 0.6 hour work) |
+| kNormal.ml | ✅  |
 |alpha.ml | 
 |anchor.ml
 |assoc.ml
@@ -33,3 +33,6 @@ Currently, nothing works.
 | regAlloc.ml
 | simm.ml
 | virtual.ml
+
+### Known problems
+lexer/parser fails to parse identifiers that contain `_` (underscores).
