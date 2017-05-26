@@ -20,7 +20,7 @@
 | exp GREATER_EQUAL exp||
 | COMMA: elems||
 | LESS_MINUS: simple_exp DOT LPAREN exp RPAREN LESS_MINUS exp||
-| prec_if: IF exp THEN exp ELSE exp||
+| prec_if: IF exp THEN exp ELSE exp| ✅  |
 | SEMICOLON: exp SEMICOLON exp||
 | prec_let: LET IDENT EQUAL exp IN exp| :ok: (unique types are not assigned)|
 | LET REC fundef IN exp||
