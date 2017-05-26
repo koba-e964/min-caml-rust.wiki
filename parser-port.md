@@ -1,27 +1,27 @@
 |cases in `exp` | status |
 |:----:|:----:|
 | simple_exp |:ok:|
-| NOT exp |:ok:|
-| MINUS exp||
-| exp PLUS exp||
+| prec_app: NOT exp |:ok:|
+| exp actual_args|:ok:|
+| ARRAY_CREATE simple_exp simple_exp||
+| prec_unary_minus: MINUS exp||
+| MINUS_DOT exp||
+| AST_DOT: exp AST_DOT exp||
+| exp SLASH_DOT exp||
+| PLUS: exp PLUS exp||
 | exp MINUS exp||
-| exp EQUAL exp||
+| exp PLUS_DOT exp||
+| exp MINUS_DOT exp||
+| EQUAL (left): exp EQUAL exp||
 | exp LESS_GREATER exp||
 | exp LESS exp||
 | exp GREATER exp||
 | exp LESS_EQUAL exp||
 | exp GREATER_EQUAL exp||
-| IF exp THEN exp ELSE exp||
-| MINUS_DOT exp||
-| exp PLUS_DOT exp||
-| exp MINUS_DOT exp||
-| exp AST_DOT exp||
-| exp SLASH_DOT exp||
-| LET IDENT EQUAL exp IN exp||
+| COMMA: elems||
+| LESS_MINUS: simple_exp DOT LPAREN exp RPAREN LESS_MINUS exp||
+| prec_if: IF exp THEN exp ELSE exp||
+| SEMICOLON: exp SEMICOLON exp||
+| prec_let: LET IDENT EQUAL exp IN exp||
 | LET REC fundef IN exp||
-| exp actual_args|:ok:|
-| elems||
 | LET LPAREN pat RPAREN EQUAL exp IN exp||
-| simple_exp DOT LPAREN exp RPAREN LESS_MINUS exp||
-| exp SEMICOLON exp||
-| ARRAY_CREATE simple_exp simple_exp||
