@@ -6,8 +6,8 @@
 | ARRAY_CREATE simple_exp simple_exp||
 | prec_unary_minus: MINUS exp||
 | MINUS_DOT exp||
-| AST_DOT: exp AST_DOT exp||
-| exp SLASH_DOT exp||
+| AST_DOT: exp AST_DOT exp| ✅  |
+| exp SLASH_DOT exp| ✅  |
 | PLUS: exp PLUS exp||
 | exp MINUS exp||
 | exp PLUS_DOT exp||
