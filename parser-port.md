@@ -1,8 +1,8 @@
 |cases in `exp` | status |
 |:----:|:----:|
-| simple_exp |:ok:|
-| prec_app: NOT exp |:ok:|
-| exp actual_args|:ok:|
+| simple_exp | ✅  |
+| prec_app: NOT exp | ✅  |
+| exp actual_args| ✅  |
 | ARRAY_CREATE simple_exp simple_exp||
 | prec_unary_minus: MINUS exp||
 | MINUS_DOT exp||
@@ -22,6 +22,6 @@
 | LESS_MINUS: simple_exp DOT LPAREN exp RPAREN LESS_MINUS exp||
 | prec_if: IF exp THEN exp ELSE exp||
 | SEMICOLON: exp SEMICOLON exp||
-| prec_let: LET IDENT EQUAL exp IN exp||
+| prec_let: LET IDENT EQUAL exp IN exp| :ok: (unique types are not assigned)|
 | LET REC fundef IN exp||
 | LET LPAREN pat RPAREN EQUAL exp IN exp||
