@@ -8,16 +8,8 @@
 | MINUS_DOT exp||
 | AST_DOT: exp AST_DOT exp| ✅  |
 | exp SLASH_DOT exp| ✅  |
-| PLUS: exp PLUS exp||
-| exp MINUS exp||
-| exp PLUS_DOT exp||
-| exp MINUS_DOT exp||
-| EQUAL (left): exp EQUAL exp||
-| exp LESS_GREATER exp||
-| exp LESS exp||
-| exp GREATER exp||
-| exp LESS_EQUAL exp||
-| exp GREATER_EQUAL exp||
+| PLUS: exp PLUS/MINUS/PLUS_DOT/MINUS_DOT exp| ✅  |
+| EQUAL (left): exp EQUAL/LESS_GREATER/LESS /GREATER/LESS_EQUAL/GREATER_EQUAL exp| ✅  |
 | COMMA: elems||
 | LESS_MINUS: simple_exp DOT LPAREN exp RPAREN LESS_MINUS exp||
 | prec_if: IF exp THEN exp ELSE exp| ✅  |
