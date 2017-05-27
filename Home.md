@@ -11,7 +11,7 @@ Currently, nothing works.
 | syntax.ml | :white_check_mark: |
 | type.ml | :white_check_mark: |
 | id.ml | :white_check_mark: |
-| lexer.mll | partial (replaced with `nom`) |
+| lexer.mll | partial (replaced with `nom`) https://github.com/koba-e964/min-caml-rust/wiki/parser-port |
 | parser.mly | partial (replaced with `nom`) |
 | typing.ml | :white_check_mark: (full of ugly hacks) |
 | kNormal.ml | :white_check_mark: |
@@ -35,4 +35,3 @@ Currently, nothing works.
 | virtual.ml
 
 ## Known problems
-lexer/parser fails to parse identifiers that contain `_` (underscores).
