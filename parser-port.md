@@ -4,8 +4,7 @@
 | prec_app: NOT exp | ✅  |
 | exp actual_args| ✅  |
 | ARRAY_CREATE simple_exp simple_exp||
-| prec_unary_minus: MINUS exp||
-| MINUS_DOT exp||
+| prec_unary_minus: MINUS/MINUS_DOT exp| ✅  |
 | AST_DOT: exp AST_DOT exp| ✅  |
 | exp SLASH_DOT exp| ✅  |
 | PLUS: exp PLUS/MINUS/PLUS_DOT/MINUS_DOT exp| ✅  |
