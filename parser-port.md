@@ -3,7 +3,7 @@
 | simple_exp | ✅  |
 | prec_app: NOT exp | ✅  |
 | exp actual_args| ✅  |
-| ARRAY_CREATE simple_exp simple_exp||
+| ARRAY_CREATE simple_exp simple_exp| partial |
 | prec_unary_minus: MINUS/MINUS_DOT exp| ✅  |
 | AST_DOT: exp AST_DOT exp| ✅  |
 | exp SLASH_DOT exp| ✅  |
