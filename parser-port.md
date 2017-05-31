@@ -15,4 +15,4 @@
 | SEMICOLON: exp SEMICOLON exp| ✅  |
 | prec_let: LET IDENT EQUAL exp IN exp| ✅  |
 | LET REC fundef IN exp| ✅  |
-| LET LPAREN pat RPAREN EQUAL exp IN exp||
+| LET LPAREN pat RPAREN EQUAL exp IN exp| ✅  |
