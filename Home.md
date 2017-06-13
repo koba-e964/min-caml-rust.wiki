@@ -11,14 +11,14 @@ Currently, nothing works.
 | syntax.ml | :white_check_mark: |
 | type.ml | :white_check_mark: |
 | id.ml | :white_check_mark: |
-| lexer.mll | partial (replaced with `nom`) https://github.com/koba-e964/min-caml-rust/wiki/parser-port |
-| parser.mly | partial (replaced with `nom`) |
+| lexer.mll | ✅  (replaced with `nom`) https://github.com/koba-e964/min-caml-rust/wiki/parser-port |
+| parser.mly | ✅  (replaced with `nom`) |
 | typing.ml | :white_check_mark: (full of ugly hacks) |
 | kNormal.ml | :white_check_mark: |
-|alpha.ml | 
+|alpha.ml | ✅  |
+|beta.ml | ✅  |
+|assoc.ml | ✅  |
 |anchor.ml
-|assoc.ml
-|beta.ml
 |closure.ml
 |constFold.ml
 |elim.ml
