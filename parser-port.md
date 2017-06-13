@@ -10,7 +10,7 @@
 | PLUS: exp PLUS/MINUS/PLUS_DOT/MINUS_DOT exp| ✅  |
 | EQUAL (left): exp EQUAL/LESS_GREATER/LESS /GREATER/LESS_EQUAL/GREATER_EQUAL exp| ✅  |
 | COMMA: elems| ✅  |
-| LESS_MINUS: simple_exp DOT LPAREN exp RPAREN LESS_MINUS exp| partial |
+| LESS_MINUS: simple_exp DOT LPAREN exp RPAREN LESS_MINUS exp| ✅  |
 | prec_if: IF exp THEN exp ELSE exp| ✅  |
 | SEMICOLON: exp SEMICOLON exp| ✅  |
 | prec_let: LET IDENT EQUAL exp IN exp| ✅  |
