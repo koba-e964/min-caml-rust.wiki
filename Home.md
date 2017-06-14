@@ -18,11 +18,11 @@ Currently, nothing works.
 |alpha.ml | ✅  |
 |beta.ml | ✅  |
 |assoc.ml | ✅  |
+|inline.ml
+|elim.ml
 |anchor.ml
 |closure.ml
 |constFold.ml
-|elim.ml
-|inline.ml
 |main.ml
 
 ### Target-specific
