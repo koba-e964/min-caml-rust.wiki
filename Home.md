@@ -19,7 +19,7 @@ Currently, nothing works.
 |beta.ml | ✅  |
 |assoc.ml | ✅  |
 |inline.ml
-|elim.ml
+|elim.ml | ✅  |
 |anchor.ml
 |closure.ml
 |constFold.ml
