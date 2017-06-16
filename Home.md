@@ -19,10 +19,10 @@ Currently, nothing works.
 |beta.ml | ✅  |
 |assoc.ml | ✅  |
 |inline.ml
+|constFold.ml | partial (tuple is not supported) |
 |elim.ml | ✅  |
 |anchor.ml
 |closure.ml
-|constFold.ml
 |main.ml
 
 ### Target-specific
