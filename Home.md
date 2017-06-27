@@ -19,7 +19,7 @@ Currently, nothing works.
 |beta.ml | ✅  |
 |assoc.ml | ✅  |
 |inline.ml
-|constFold.ml | partial (tuple is not supported) |
+|constFold.ml | ✅  |
 |elim.ml | ✅  |
 |anchor.ml
 |closure.ml
