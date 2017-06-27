@@ -35,5 +35,3 @@ Currently, nothing works.
 | virtual.ml
 
 ## Known problems
-
-There is some problem in `typing.rs`. Probably it is caused by failure of referring to `extenv`.
