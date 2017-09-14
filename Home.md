@@ -21,7 +21,7 @@ Currently, nothing works.
 |inline.ml | ✅  |
 |constFold.ml | ✅  |
 |elim.ml | ✅   (threshold = 50, recursive functions like in `ack.ml` blow up)|
-|anchor.ml
+|anchor.ml | For html generation, not necessary for our project |
 |closure.ml
 |main.ml
 
