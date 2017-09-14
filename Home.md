@@ -18,9 +18,9 @@ Currently, nothing works.
 |alpha.ml | ✅  |
 |beta.ml | ✅  |
 |assoc.ml | ✅  |
-|inline.ml
+|inline.ml | ✅  |
 |constFold.ml | ✅  |
-|elim.ml | ✅  |
+|elim.ml | ✅  (threshold = 50, recursive functions blow up)|
 |anchor.ml
 |closure.ml
 |main.ml
