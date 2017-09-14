@@ -20,7 +20,7 @@ Currently, nothing works.
 |assoc.ml | ✅  |
 |inline.ml | ✅  |
 |constFold.ml | ✅  |
-|elim.ml | ✅  (threshold = 50, recursive functions blow up)|
+|elim.ml | ✅   (threshold = 50, recursive functions like in `ack.ml` blow up)|
 |anchor.ml
 |closure.ml
 |main.ml
