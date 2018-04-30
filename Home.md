@@ -1,7 +1,7 @@
 # MinCaml on Rust
 This project is a port of [min-caml](https://github.com/esumii/min-caml) from OCaml to Rust.
 
-Currently, nothing works.
+Currently, architecture-independent features work. Architecture-dependent features are not working.
 
 ## Progress
 
