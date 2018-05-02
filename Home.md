@@ -32,6 +32,6 @@ Currently, architecture-independent features work. Architecture-dependent featur
 | emit.ml
 | regAlloc.ml
 | simm.ml
-| virtual.ml
+| virtual.ml | -> `x86/virtual_asm.rs`, 20% |
 
 ## Known problems
