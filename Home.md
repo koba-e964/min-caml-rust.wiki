@@ -25,10 +25,10 @@ Currently, architecture-independent features work. Architecture-dependent featur
 |closure.ml | Partially tested |
 |main.ml
 
-### Target-specific
+### Target-specific (x86)
 | File | Status |
 | --- | --- |
-|asm.ml
+|asm.ml | Partially done |
 | emit.ml
 | regAlloc.ml
 | simm.ml
