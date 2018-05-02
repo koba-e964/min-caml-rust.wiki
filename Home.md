@@ -28,7 +28,7 @@ Currently, architecture-independent features work. Architecture-dependent featur
 ### Target-specific (x86)
 | File | Status |
 | --- | --- |
-|asm.ml | Partially done |
+|asm.ml | ✅  |
 | emit.ml
 | regAlloc.ml
 | simm.ml
