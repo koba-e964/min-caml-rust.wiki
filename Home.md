@@ -28,10 +28,10 @@ Currently, architecture-independent features work. Architecture-dependent featur
 ### Target-specific (x86)
 | File | Status |
 | --- | --- |
-|asm.ml | ✅  (`Display` is not fully implemented)|
+|asm.ml | ✅ |
 | emit.ml
 | regAlloc.ml
 | simm.ml
-| virtual.ml | -> `x86/virtual_asm.rs`, 80% |
+| virtual.ml | -> `x86/virtual_asm.rs`, ✅  |
 
 ## Known problems
