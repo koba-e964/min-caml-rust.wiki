@@ -35,3 +35,6 @@ Currently, architecture-independent features work. Architecture-dependent featur
 | virtual.ml | -> `x86/virtual_asm.rs`, ✅  |
 
 ## Known problems
+
+## TODOs
+Adapt to https://github.com/rust-lang/rust/pull/49394
