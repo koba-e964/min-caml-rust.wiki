@@ -37,3 +37,4 @@ Currently, architecture-independent features work. Architecture-dependent featur
 ## Known problems
 
 ## TODOs
+- How to install rust-clippy changed. Need to fix `.travis.yml`.
