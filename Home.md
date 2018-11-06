@@ -8,13 +8,13 @@ Currently, architecture-independent features work. Architecture-dependent featur
 ### Target-independent
 | File | Status |
 | --- | --- |
-| syntax.ml | :white_check_mark: |
-| type.ml | :white_check_mark: |
-| id.ml | :white_check_mark: |
+| syntax.ml | ✅ |
+| type.ml | ✅ |
+| id.ml | ✅ |
 | lexer.mll | ✅  (replaced with `nom`) https://github.com/koba-e964/min-caml-rust/wiki/parser-port |
 | parser.mly | ✅  (replaced with `nom`) |
-| typing.ml | :white_check_mark: (full of ugly hacks) |
-| kNormal.ml | :white_check_mark: |
+| typing.ml | ✅ (full of ugly hacks) |
+| kNormal.ml | ✅ |
 |alpha.ml | ✅  |
 |beta.ml | ✅  |
 |assoc.ml | ✅  |
