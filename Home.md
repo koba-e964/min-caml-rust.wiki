@@ -30,11 +30,10 @@ Currently, architecture-independent features work. Architecture-dependent featur
 | --- | --- |
 |asm.ml | ✅ |
 | emit.ml
-| regAlloc.ml
+| regAlloc.ml | `x86/reg_alloc.rs`, ✅ |
 | simm.ml | ✅ |
 | virtual.ml | -> `x86/virtual_asm.rs`, ✅  |
 
 ## Known problems
 
 ## TODOs
-- How to install rust-clippy changed. Need to fix `.travis.yml`.
