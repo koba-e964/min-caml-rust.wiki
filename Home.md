@@ -34,8 +34,17 @@ Currently, architecture-independent features work. Architecture-dependent featur
 | simm.ml | ✅ |
 | virtual.ml | -> `x86/virtual_asm.rs`, ✅  |
 
+### Target-specific (arm64)
+| File | Status |
+| --- | --- |
+|asm.ml | ✅ |
+| emit.ml||
+| regAlloc.ml | -> `arm64/reg_alloc.rs`|
+| simm.ml ||
+| virtual.ml | -> `arm64/virtual_asm.rs`|
+
 ## Known problems
 
 ## TODOs
 - Migrate x86 -> x86_64
-- Implement ARM-specific code
+- Implement arm64-specific code
