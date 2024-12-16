@@ -37,3 +37,5 @@ Currently, architecture-independent features work. Architecture-dependent featur
 ## Known problems
 
 ## TODOs
+- Migrate x86 -> x86_64
+- Implement ARM-specific code
